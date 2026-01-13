@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SEOIL TIMBER STRATEGIC DASHBOARD V5</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" as="style" crossorigin
+    href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+</head>
+
+<body>
+
+  <div class="wrapper">
+    <header>
+      <div>
+        <h1 id="doc-title"></h1>
+        <div id="doc-subtitle"></div>
+      </div>
+      <button id="theme-btn">Dark/Light Mode</button>
+    </header>
+
+    <!-- 1. Executive Summary -->
+    <section id="executive">
+      <h2>01. EXECUTIVE DIAGNOSIS (성장 진단)</h2>
+      <div class="summary-grid">
+        <div id="exec-insights"></div>
+        <div id="exec-kpis" class="kpi-container"></div>
+      </div>
+    </section>
+
+    <!-- 2. Competitor Benchmarking -->
+    <section id="competitors">
+      <h2>02. COMPETITOR LANDSCAPE (12개사 분석)</h2>
+      <p style="margin-bottom: 20px; color: var(--text-mute);">
+        * 업체명을 클릭하면 상세 SWOT 분석이 펼쳐집니다.
+      </p>
+      <div style="overflow-x: auto;">
+        <table>
+          <thead>
+            <tr>
+              <th>Company</th>
+              <th width="10%">Type</th>
+              <th width="10%">Place</th>
+              <th width="10%">Blog</th>
+              <th>Revenue Model</th>
+              <th width="10%">Detail</th>
+            </tr>
+          </thead>
+          <tbody id="comp-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 3. Seoil Timber Deep SWOT -->
+    <section id="swot">
+      <h2>03. SEOIL TIMBER DEEP SWOT</h2>
+      <div id="seoil-swot-area" class="seoil-swot-grid"></div>
+    </section>
+
+    <!-- 4. Platform Strategy -->
+    <section id="strategy">
+      <h2>04. PLATFORM STRATEGY (Place & Blog)</h2>
+      <div style="margin-bottom: 30px;">
+        <h3 style="margin-bottom: 15px; font-size: 1.1rem; color: var(--text);">[NAVER PLACE] 30 Key Keywords</h3>
+        <div id="place-keywords"></div>
+      </div>
+
+      <div class="strategy-grid">
+        <div id="blog-topics" class="strategy-box"></div>
+        <div id="blog-banned" class="strategy-box"></div>
+      </div>
+    </section>
+
+    <!-- 5. 180-Day Revenue Roadmap -->
+    <section id="roadmap">
+      <h2>05. 180-DAY REVENUE GROWTH ROADMAP</h2>
+      <p style="margin-bottom: 20px; color: var(--text-mute);">매출 100% 성장을 위한 단계별 실행 매뉴얼</p>
+      <div id="roadmap-container" class="roadmap-container"></div>
+    </section>
+
+    <footer class="report-footer">
+      <p>
+        <span class="footer_or">Seoil Timber Digital Transformation Strategy (v5.0)</span> <br />
+        본 자료는 Seoil Timber를 기준으로 국내 목재 시장, 경쟁사, 네이버 플랫폼(Place·Blog·Search)에 대한
+        조사 및 분석 결과를 토대로 작성되었습니다.
+      </p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
